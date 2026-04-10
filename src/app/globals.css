@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-border: var(--border);
+  
+  --font-sans: "Poppins", var(--font-geist-sans);
+}
+
+:root, .light {
+  --background: #ffffff;
+  --foreground: #040301;
+  --primary: #00695C;
+  --secondary: #f5f5f7; /* Gris clair Apple-style */
+  --border: rgba(0, 0, 0, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #000000; /* Noir pur */
+    --foreground: #f8f9fa;
+    --secondary: #0a0a0a; /* Noir très légèrement grisé pour les cartes */
+    --border: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.dark {
+  --background: #000000; /* Noir pur */
+  --foreground: #f8f9fa;
+  --secondary: #0a0a0a; /* Noir très légèrement grisé pour les cartes */
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: color-mix(in srgb, var(--background), transparent 30%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.dark .glass {
+  background: rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 255, 255, 0.05);
+}
