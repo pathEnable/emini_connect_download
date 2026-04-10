@@ -6,8 +6,8 @@ import { Github, Twitter, Linkedin } from "./Icons";
 export default function Footer() {
   return (
     <footer className="py-16 px-6 border-t border-border bg-secondary">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
-        <div className="col-span-1 md:col-span-2">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-center md:text-left">
+        <div className="col-span-1 md:col-span-2 flex flex-col items-center md:items-start">
           <div className="flex items-center gap-2 mb-6">
             <div className="bg-primary p-2 rounded-xl">
               <Shield className="w-5 h-5 text-white" />
@@ -55,9 +55,9 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-foreground/30">
+      <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-foreground/30 text-center">
         <p>© 2026 Emini Connect. Tous droits réservés.</p>
-        <div className="flex gap-8">
+        <div className="flex flex-col sm:flex-row gap-4 sm:gap-8">
           <span>Version v2.1.0</span>
           <span>Status: Stable</span>
         </div>

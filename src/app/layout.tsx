@@ -13,6 +13,8 @@ export const metadata: Metadata = {
   description: "Download Emini Connect for secure corporate communication, VoIP calls, and team collaboration. The next generation of professional messaging.",
 };
 
+import ThemeToggle from "@/components/ThemeToggle";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -22,6 +24,9 @@ export default function RootLayout({
     <html lang="en" className="h-full scroll-smooth">
       <body className={`${poppins.variable} font-sans antialiased bg-background text-foreground min-h-screen flex flex-col transition-colors duration-300`}>
         {children}
+        <div className="fixed bottom-6 right-6 z-50 md:hidden scale-110 shadow-2xl">
+          <ThemeToggle />
+        </div>
       </body>
     </html>
   );

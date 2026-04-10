@@ -9,7 +9,7 @@ export default function Hero() {
   const apkUrl = "https://github.com/pathEnable/Corporate_connect/releases/download/v2.1.0%2B2008/app-arm64-v8a-release.apk";
 
   return (
-    <section className="relative min-h-screen pt-32 pb-20 px-6 flex flex-col items-center overflow-hidden">
+    <section className="relative min-h-screen pt-24 pb-16 md:pt-32 md:pb-20 px-6 flex flex-col items-center overflow-hidden">
       {/* Background Decorative Glows */}
       <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/20 blur-[120px] rounded-full" />
       <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-primary/10 blur-[120px] rounded-full" />
@@ -28,7 +28,7 @@ export default function Hero() {
             Nouvelle version v2.1.0 disponible
           </div>
 
-          <h1 className="text-2xl sm:text-5xl md:text-7xl font-extrabold leading-[1.1] py-4 mb-6 text-foreground overflow-visible text-balance tracking-tight drop-shadow-sm">
+          <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[1.1] py-4 mb-6 text-foreground overflow-visible text-balance tracking-tight drop-shadow-sm">
             La Communication <br className="hidden sm:block" />
             <span className="text-primary">Corporate Réinventée.</span>
           </h1>
@@ -38,7 +38,7 @@ export default function Hero() {
             des appels VoIP cristallins et une intégration parfaite pour les entreprises modernes.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4">
+          <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
             <motion.a
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}

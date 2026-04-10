@@ -50,7 +50,7 @@ const features = [
 
 export default function Features() {
   return (
-    <section id="features" className="py-24 px-6 relative bg-secondary">
+    <section id="features" className="py-16 md:py-24 px-6 relative bg-secondary">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <motion.h2 
