@@ -6,7 +6,7 @@ import { Github } from "./Icons";
 import Image from "next/image";
 
 export default function Hero() {
-  const apkUrl = "https://github.com/pathEnable/Corporate_connect/releases/download/v2.1.0%2B2008/app-arm64-v8a-release.apk";
+  const apkUrl = "https://github.com/pathEnable/Corporate_connect/releases/download/v1.1.2/app-arm64-v8a-release.apk";
 
   return (
     <section className="relative min-h-screen pt-24 pb-16 md:pt-32 md:pb-20 px-6 flex flex-col items-center overflow-hidden">
