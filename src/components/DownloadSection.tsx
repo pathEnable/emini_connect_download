@@ -5,7 +5,7 @@ import { Monitor, Smartphone, Apple } from "lucide-react";
 import Image from "next/image";
 
 export default function DownloadSection() {
-  const apkUrl = "https://github.com/pathEnable/Corporate_connect/releases/download/v2.1.1/app-arm64-v8aa-release.apk";
+  const apkUrl = "https://github.com/pathEnable/Corporate_connect/releases/download/v1.1.2/app-arm64-v8a-release.apk";
 
   return (
     <section id="download" className="py-16 md:py-24 px-6 relative overflow-hidden">
