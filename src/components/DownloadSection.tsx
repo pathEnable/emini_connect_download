@@ -54,7 +54,7 @@ export default function DownloadSection() {
               <div className="text-left">
                 <p className="text-xs text-foreground/40 uppercase tracking-widest font-bold mb-1">Android</p>
                 <p className="text-xl font-bold">Télécharger l&apos;APK</p>
-                <p className="text-sm text-foreground/30 mt-1">Version v2.1.0 (arm64-v8a)</p>
+                <p className="text-sm text-foreground/30 mt-1">Version v2.1.2 (arm64-v8a)</p>
               </div>
             </a>
 
